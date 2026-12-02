@@ -1,0 +1,7 @@
+# The secrets. `.env.example` is the one that is tracked.
+.env
+.env.*
+!.env.example
+
+node_modules/
+npm-debug.log*
